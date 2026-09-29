@@ -98,4 +98,5 @@ It's a potion that transforms the pawn in a stone wall, figuratevily. It lowers 
 It's a potion that gives a boost to the pawn fighting ability. It boosts pain tollerance, melee hit and dodge chance, consciousness, blood pumping and moving. But it gives a big morale hit of -12, whatch out for berserker rage.
 
 * _Preil_
+
 It's a potion that is usefull only occasionally. It lowers a lot the psychic sensitivity of the pawn and lowers the consciousness a little bit. Can be usefull when figthing psychers or psychic drones.
