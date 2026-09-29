@@ -16,3 +16,8 @@ Wiki categories:
 
 Mod compatibilities:
 
+* [Halffoot]()
+* [Ideology]()
+* [Stoneborn Cuisine]()
+* [Stoneborn Faction Expansion]()
+* [Vanilla Faction Expanded Medieval 2]()
