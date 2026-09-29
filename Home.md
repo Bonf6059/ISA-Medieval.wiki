@@ -5,14 +5,14 @@ This wiki will be usefull if need info about a specific thing or if you want to 
 Wiki categories:
 
 * [Alchemy](https://github.com/Bonf6059/ISA-Medieval/wiki/Alchemy)
-* [Botany](https://github.com/Bonf6059/ISA-Medieval/wiki/Botany)
-* [Food](https://github.com/Bonf6059/ISA-Medieval/wiki/Food)
-* [Drinks](https://github.com/Bonf6059/ISA-Medieval/wiki/Drinks)
-* [Weapons](https://github.com/Bonf6059/ISA-Medieval/wiki/Weapons)
-* [Armors](https://github.com/Bonf6059/ISA-Medieval/wiki/Armors)
-* [Clothings](https://github.com/Bonf6059/ISA-Medieval/wiki/Clothings)
 * [Apiculture](https://github.com/Bonf6059/ISA-Medieval/wiki/Apiculture)
+* [Armors](https://github.com/Bonf6059/ISA-Medieval/wiki/Armors)
+* [Botany](https://github.com/Bonf6059/ISA-Medieval/wiki/Botany)
+* [Clothings](https://github.com/Bonf6059/ISA-Medieval/wiki/Clothings)
+* [Drinks](https://github.com/Bonf6059/ISA-Medieval/wiki/Drinks)
+* [Food](https://github.com/Bonf6059/ISA-Medieval/wiki/Food)
 * [Storage solutions](https://github.com/Bonf6059/ISA-Medieval/wiki/Storage-solutions)
+* [Weapons](https://github.com/Bonf6059/ISA-Medieval/wiki/Weapons)
 
 Mod compatibilities:
 
