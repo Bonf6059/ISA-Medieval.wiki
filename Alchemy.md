@@ -53,7 +53,7 @@ The herbalist's table is used to produce herbs related alchemycal items. Most of
 Below you can find the explanation for every item that can be produced with it:
 
 _Herbal Extract_
-It's the slighlty worse medieval version of industrial medicines, it can be used on any colonist that can get cured by industrial medicines or better. It spoils after 2 years like herbal medicine.
+It's the middle ground between herbal medicine and industrial medicine, it can be used on any colonist that can get cured by herbal medicines or better. It spoils after 2 years like herbal medicine.
 
 _Opium_
 A particularly strong and very addictive painkiller capable of entirely nullifying one's pain. It's dangerous to use but it can be used in the druglab to produce other things.
