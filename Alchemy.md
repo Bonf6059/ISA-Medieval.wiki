@@ -1,7 +1,7 @@
 # **Introduction to alchemy**
 
 This is probably the most developed part of the mod, but everything is still very coherent and "basic".
-The alchemy system is based on 2 workbenches and 1 processor: druglab and herbalist's table and distillery.
+The alchemy system is based on 2 workbenches and 1 processor: druglab, herbalist's table and distillery.
 
 The workbenches have almost all the recipes related to alchemy and will be a musthave, below you can find what each workbench can make:
 
