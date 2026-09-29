@@ -35,15 +35,15 @@ The druglab is used to produce the more advanced alchemycal items other than wha
 
 Below you can find the explanation for every item that can be produced with it:
 
-_Crivice Scent_
+* _Crivice Scent_
 
 It's the costly medieval version of the healer mech serum. You can use it to regenerate lost limbs or cure old age related illneses.
 
-_Silvarn_
+* _Silvarn_
 
 Often used by hunters, it increases shooting accuracy and hunting stealth with slight boost to sight and consciousness.
 
-_Mushes_
+* _Mushes_
 
 Every mush is only a crafting ingredients like beer wort. They can be used in a Distillery to produce usefull potions.
 
@@ -55,26 +55,26 @@ The herbalist's table is used to produce herbs related alchemycal items. Most of
 
 Below you can find the explanation for every item that can be produced with it:
 
-_Herbal Extract_
+* _Herbal Extract_
 
 It's the middle ground between herbal medicine and industrial medicine, it can be used on any colonist that can get cured by herbal medicines or better. It spoils after 2 years like herbal medicine.
 
-_Opium_
+* _Opium_
 
 A particularly strong and very addictive painkiller capable of entirely nullifying one's pain. It's dangerous to use but it can be used in the druglab to produce other things.
 
-_Galix Pill_
+* _Galix Pill_
 
 Used to boost the immune system and made from easy-to-gather ingredients. It can be usefull to any colony even though the boost is quite small it is offsetted by how easy it is to produce.
 
-_Sleetherb Balm_
+* _Sleetherb Balm_
 
 It gives a very small boost to pain tollerance and can be used to boost the max comfortable temperature for a few hours just enough to prevent heatstroke in most cases.
 
-_Sagewick Balm_
+* _Sagewick Balm_
 
 It gives a very small boost to pain tollerance and can be used to boost the min comfortable temperature for a few hours just enough to prevent hypotermia in most cases.
 
-_Bandages_ - WIP
+* _Bandages_ - WIP
 
 It's the medieval version of industrial medicines. disinfectant bandages made with cotton and herbal medicine.
