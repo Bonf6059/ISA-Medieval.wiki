@@ -6,7 +6,7 @@ The alchemy system is based on 2 workbenches and 1 processor: druglab and herbal
 The workbenches have almost all the recipes related to alchemy and will be a musthave, below you can find what each workbench can make:
 
 _Druglab_
-* [Crivice Scent](url)
+* Crivice Scent
 * Silvarn
 * Paregoric Mush
 * Rathix Mush
@@ -19,8 +19,7 @@ _Herbalist's Table_
 * Galix Pill
 * Sleetherb Balm
 * Sagewick Balm
-* Cool patches - WIP
-* Hot patches - WIP
+* Bandages- WIP
 
 _Distillery_
 * Paregoric
@@ -38,3 +37,35 @@ Below you can find the explanation for every item that can be produced with it:
 
 _Crivice Scent_
 It's the costly medieval version of the healer mech serum. You can use it to regenerate lost limbs or cure old age related illneses.
+
+_Silvarn_
+Often used by hunters, it increases shooting accuracy and hunting stealth with slight boost to sight and consciousness.
+
+_Mushes_
+Every mush is only a crafting ingredients like beer wort. They can be used in a Distillery to produce usefull potions.
+
+
+
+# **Herbalist's table**
+
+The herbalist's table is used to produce herbs related alchemycal items. Most of the times it's used for basic items that can be usefull in a pinch even to more advanced colonies.
+
+Below you can find the explanation for every item that can be produced with it:
+
+_Herbal Extract_
+It's the slighlty worse medieval version of industrial medicines, it can be used on any colonist that can get cured by industrial medicines or better. It spoils after 2 years like herbal medicine.
+
+_Opium_
+A particularly strong and very addictive painkiller capable of entirely nullifying one's pain. It's dangerous to use but it can be used in the druglab to produce other things.
+
+_Galix Pill_
+Used to boost the immune system and made from easy-to-gather ingredients. It can be usefull to any colony even though the boost is quite small it is offsetted by how easy it is to produce.
+
+_Sleetherb Balm_
+It gives a very small boost to pain tollerance and can be used to boost the max comfortable temperature for a few hours just enough to prevent heatstroke in most cases.
+
+_Sagewick Balm_
+It gives a very small boost to pain tollerance and can be used to boost the min comfortable temperature for a few hours just enough to prevent hypotermia in most cases.
+
+_Bandages_ - WIP
+It's the medieval version of industrial medicines. disinfectant bandages made with cotton and herbal medicine.
