@@ -29,7 +29,7 @@ _Distillery_
 
 
 
-# **Druglab**
+## **Druglab**
 
 The druglab is used to produce the more advanced alchemycal items other than whatever else is used for in vanilla or other mods, it is the same as the vanilla version but I've removed the need for components to build it.
 
@@ -46,7 +46,7 @@ _Mushes_
 
 
 
-# **Herbalist's table**
+## **Herbalist's table**
 
 The herbalist's table is used to produce herbs related alchemycal items. Most of the times it's used for basic items that can be usefull in a pinch even to more advanced colonies.
 
@@ -72,7 +72,7 @@ _Bandages_ - WIP
 
 
 
-# **Distillery**
+## **Distillery**
 
 As the name says it's a distillery. At the moment it's used to refine mushes to actual usuable potions, it needs fuel and time but it will get there.
 
