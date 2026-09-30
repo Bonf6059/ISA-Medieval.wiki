@@ -1,6 +1,6 @@
 Everything related to apiculture is part of the addon "[ISA-Hornetkeeping](https://github.com/Bonf6059/ISA-Hornetkeeping/tree/main)"
 
-# ** The basics **
+# **The basics**
 
 The first two things you will need are an apiary (unlocked with the related research) and a bit of luck, because to build it you need either a queen bee or a hornet larvae. The hornet apiary must be kept far from beaten path because the hornets are aggresives and will attack if the pawns get to close.
 
