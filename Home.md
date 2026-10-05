@@ -8,8 +8,7 @@ Wiki categories:
 * [Apiculture](https://github.com/Bonf6059/ISA-Medieval/wiki/Apiculture)
 * [Botany](https://github.com/Bonf6059/ISA-Medieval/wiki/Botany)
 * [Clothes](https://github.com/Bonf6059/ISA-Medieval/wiki/Clothes)
-* [Drinks](https://github.com/Bonf6059/ISA-Medieval/wiki/Drinks)
-* [Food](https://github.com/Bonf6059/ISA-Medieval/wiki/Food)
+* [Food & Drinks](https://github.com/Bonf6059/ISA-Medieval/wiki/Food-&-Drinks)
 * [Weapons](https://github.com/Bonf6059/ISA-Medieval/wiki/Weapons)
 
 Mod compatibilities:
