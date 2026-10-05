@@ -6,9 +6,8 @@ Wiki categories:
 
 * [Alchemy](https://github.com/Bonf6059/ISA-Medieval/wiki/Alchemy)
 * [Apiculture](https://github.com/Bonf6059/ISA-Medieval/wiki/Apiculture)
-* [Armors](https://github.com/Bonf6059/ISA-Medieval/wiki/Armors)
 * [Botany](https://github.com/Bonf6059/ISA-Medieval/wiki/Botany)
-* [Clothings](https://github.com/Bonf6059/ISA-Medieval/wiki/Clothings)
+* [Clothes](https://github.com/Bonf6059/ISA-Medieval/wiki/Clothes)
 * [Drinks](https://github.com/Bonf6059/ISA-Medieval/wiki/Drinks)
 * [Food](https://github.com/Bonf6059/ISA-Medieval/wiki/Food)
 * [Storage solutions](https://github.com/Bonf6059/ISA-Medieval/wiki/Storage-solutions)
@@ -16,8 +15,8 @@ Wiki categories:
 
 Mod compatibilities:
 
-* [Halffoot]()
-* [Ideology]()
-* [Stoneborn Cuisine]()
-* [Stoneborn Faction Expansion]()
-* [Vanilla Faction Expanded Medieval 2]()
+* [Halffoot](https://github.com/Bonf6059/ISA-Medieval/wiki/Mod-compatibilities#halffoot)
+* [Ideology](https://github.com/Bonf6059/ISA-Medieval/wiki/Mod-compatibilities#ideology)
+* [Stoneborn Cuisine](https://github.com/Bonf6059/ISA-Medieval/wiki/Mod-compatibilities#stoneborn-cuisine)
+* [Stoneborn Faction Expansion](https://github.com/Bonf6059/ISA-Medieval/wiki/Mod-compatibilities#stoneborn-faction-expansion)
+* [Vanilla Faction Expanded Medieval 2](https://github.com/Bonf6059/ISA-Medieval/wiki/Mod-compatibilities#vanilla-faction-expaded-medieval-2)
