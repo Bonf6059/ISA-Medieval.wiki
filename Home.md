@@ -10,7 +10,6 @@ Wiki categories:
 * [Clothes](https://github.com/Bonf6059/ISA-Medieval/wiki/Clothes)
 * [Drinks](https://github.com/Bonf6059/ISA-Medieval/wiki/Drinks)
 * [Food](https://github.com/Bonf6059/ISA-Medieval/wiki/Food)
-* [Storage solutions](https://github.com/Bonf6059/ISA-Medieval/wiki/Storage-solutions)
 * [Weapons](https://github.com/Bonf6059/ISA-Medieval/wiki/Weapons)
 
 Mod compatibilities:
