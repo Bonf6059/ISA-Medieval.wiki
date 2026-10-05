@@ -5,7 +5,7 @@ The alchemy system is based on 2 workbenches and 1 processor: druglab, herbalist
 
 The workbenches have almost all the recipes related to alchemy and will be a musthave, below you can find what each workbench can make:
 
-_Druglab_
+[_Druglab_](https://github.com/Bonf6059/ISA-Medieval/wiki/Alchemy#druglab)
 * Crivice Scent
 * Silvarn
 * Paregoric Mush
@@ -13,7 +13,7 @@ _Druglab_
 * Dravik Mush
 * Preil Mush
 
-_Herbalist's Table_
+[_Herbalist's Table_](https://github.com/Bonf6059/ISA-Medieval/wiki/Alchemy#herbalists-table)
 * Herbal Extract
 * Opium
 * Galix Pill
@@ -21,7 +21,7 @@ _Herbalist's Table_
 * Sagewick Balm
 * Bandages- WIP
 
-_Distillery_
+[_Distillery_](https://github.com/Bonf6059/ISA-Medieval/wiki/Alchemy#distillery)
 * Paregoric
 * Rathix
 * Dravik
