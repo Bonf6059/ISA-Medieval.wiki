@@ -64,4 +64,4 @@ _Pumpkins_
 These are plants that if used as an ingredient in the meal it will give a small mood boost.
 
 _Sleetherb & Sagewick_
-It gives a small mood boost when a pawn eats a meal with them as an ingredient.
+* It gives a small mood boost when a pawn eats a meal with them as an ingredient.
