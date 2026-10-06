@@ -15,6 +15,6 @@ Mod compatibilities:
 
 * [Halffoot](https://github.com/Bonf6059/ISA-Medieval/wiki/Mod-compatibilities#halffoot)
 * [Ideology](https://github.com/Bonf6059/ISA-Medieval/wiki/Mod-compatibilities#ideology)
+* [Vanilla Faction Expanded Medieval 2](https://github.com/Bonf6059/ISA-Medieval/wiki/Mod-compatibilities#vanilla-faction-expaded-medieval-2)
 * [Stoneborn Cuisine](https://github.com/Bonf6059/ISA-Medieval/wiki/Mod-compatibilities#stoneborn-cuisine)
 * [Stoneborn Faction Expansion](https://github.com/Bonf6059/ISA-Medieval/wiki/Mod-compatibilities#stoneborn-faction-expansion)
-* [Vanilla Faction Expanded Medieval 2](https://github.com/Bonf6059/ISA-Medieval/wiki/Mod-compatibilities#vanilla-faction-expaded-medieval-2)
