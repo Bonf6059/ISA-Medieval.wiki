@@ -2,13 +2,13 @@
 
 There are many different kind of plants, some of them have multiple uses but they are generally divided between medicinal and food.
 
-_Medicinal plants_
+[_Medicinal plants_](https://github.com/Bonf6059/ISA-Medieval/wiki/Botany#Medicinal-plants)
 * Mindwort
 * Poppy
 * FlyAgaric
 * Alraun
 
-_Fruits & vegetables_
+[_Fruits & vegetables_](https://github.com/Bonf6059/ISA-Medieval/wiki/Botany#Fruits-&-vegetables)
 * Garlic
 * Carrots
 * Tomatoes
@@ -17,7 +17,7 @@ _Fruits & vegetables_
 * Grape
 * Pumpkins
 
-_Spices_
+[_Spices_](https://github.com/Bonf6059/ISA-Medieval/wiki/Botany#Spices)
 * Sleetherb
 * Sagewick
 
