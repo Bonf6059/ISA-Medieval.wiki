@@ -8,7 +8,7 @@ There are many different kind of plants, some of them have multiple uses but the
 * FlyAgaric
 * Alraun
 
-[_Fruits & vegetables_](https://github.com/Bonf6059/ISA-Medieval/wiki/Botany#Fruits-&-vegetables)
+[_Fruits & vegetables_](https://github.com/Bonf6059/ISA-Medieval/wiki/Botany#Fruits--vegetables)
 * Garlic
 * Carrots
 * Tomatoes
